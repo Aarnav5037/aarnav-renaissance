@@ -1,6 +1,10 @@
+### CRNN Architecture (Approach A)
+![CRNN Architecture Diagram](https://github.com/Aarnav5037/aarnav-renaissance/blob/main/Approach_A.png?raw=true)
+### Seq2Seq with Attention (Approach B)
+![Seq2Seq Architecture Diagram](https://github.com/Aarnav5037/aarnav-renaissance/blob/main/Approach_B.png?raw=true)
 ---
-
-## OCR and Post-Processing Pipeline: Experimental Methodology
+Specific Test I. Optical Character Recognition of printed sources
+## OCR and LLM Post-Processing Pipeline: Experimental Methodology
 
 ### 1. Document Preprocessing and Page Segmentation
 The pipeline begins by converting PDF pages into images. To handle double-page scans, I implemented a custom splitting function based on **horizontal pixel density** rather than a simple midline cut. By detecting significant "white space" gaps only when the image width exceeds the height, the system accurately identifies true split points, significantly outperforming standard geometric splits.
